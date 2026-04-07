@@ -1,0 +1,16 @@
+# Claude Code statusline scripts
+# https://github.com/daniel3303/claudecode-status
+
+# Cache files
+status-*-cache-*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
